@@ -1,0 +1,14 @@
+# Credentials
+secrets.h
+**/secrets.h
+
+# Build artifacts
+build/
+*.bin
+*.elf
+*.map
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
