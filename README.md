@@ -14,17 +14,17 @@ An on-device **Edge AI Smart Door Lock** built on the **ESP32-S3 WROOM N16R8 CAM
 
 ```mermaid
 flowchart LR
-    CAM[OV3660 Camera] --> AI[On-Device AI\nMSR01 + MNP01 + FaceRec]
-    KP[4x4 Matrix Keypad] --> FSM[ESP32-S3 State Machine]
+    CAM["OV3660 Camera"] --> AI["On-Device AI<br/>MSR01 + MNP01 + FaceRec"]
+    KP["4x4 Matrix Keypad"] --> FSM["ESP32-S3 State Machine"]
     AI --> FSM
-    MC38[MC-38 Door Sensor] --> FSM
-    BTN[Exit Push Button] --> FSM
+    MC38["MC-38 Door Sensor"] --> FSM
+    BTN["Exit Push Button"] --> FSM
 
-    FSM --> OLED[1.3" SH1106G OLED]
-    FSM --> RELAY[2N2222 Driver -> Solenoid]
-    FSM --> BUZ[Audio Buzzer]
-    FSM -->|MJPEG Stream :80| WEB[Local Web Client]
-    FSM -->|Unknown Face UXGA Photo| TG[Telegram Bot API]
+    FSM --> OLED["1.3-inch SH1106G OLED"]
+    FSM --> RELAY["2N2222 Driver → Solenoid"]
+    FSM --> BUZ["Audio Buzzer"]
+    FSM -->|"MJPEG Stream :80"| WEB["Local Web Client"]
+    FSM -->|"Unknown Face UXGA Photo"| TG["Telegram Bot API"]
 ```
 
 ---
